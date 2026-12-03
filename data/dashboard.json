@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 15:52 UTC",
+  "updated_at": "2026-12-03 20:22 UTC",
   "overall_signal": "BULLISH",
   "total_score": 3,
   "category_labels": {
@@ -171,9 +171,9 @@
       "category": "macro",
       "name": "10Y-2Y Treasury Spread",
       "name_zh": "十年減兩年孳息差",
-      "value": 0.19,
+      "value": 0.21,
       "unit": "%",
-      "data_date": "2026-11-30",
+      "data_date": "2026-12-02",
       "signal": "RECOVERING",
       "signal_color": "warning",
       "interpretation": "CupSir 框架分類：RECOVERING。",
@@ -189,14 +189,6 @@
         "target": "T10Y2Y"
       },
       "history": [
-        {
-          "date": "2026-10-16",
-          "value": 0.35
-        },
-        {
-          "date": "2026-10-19",
-          "value": 0.38
-        },
         {
           "date": "2026-10-20",
           "value": 0.33
@@ -308,6 +300,14 @@
         {
           "date": "2026-11-30",
           "value": 0.19
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0.22
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0.21
         }
       ],
       "chart": {
@@ -325,12 +325,12 @@
       "category": "macro",
       "name": "High Yield Credit Spread",
       "name_zh": "高收益信用差",
-      "value": 3.51,
+      "value": 3.48,
       "unit": "%",
-      "data_date": "2026-12-01",
-      "signal": "ELEVATED",
-      "signal_color": "warning",
-      "interpretation": "CupSir 框架分類：ELEVATED。",
+      "data_date": "2026-12-02",
+      "signal": "NORMAL",
+      "signal_color": "positive",
+      "interpretation": "CupSir 框架分類：NORMAL。",
       "checklist": [
         "是否突破 3.5%",
         "是否快速擴大",
@@ -343,10 +343,6 @@
         "target": "BAMLH0A0HYM2"
       },
       "history": [
-        {
-          "date": "2026-10-21",
-          "value": 3.27
-        },
         {
           "date": "2026-10-22",
           "value": 3.4
@@ -462,6 +458,10 @@
         {
           "date": "2026-12-01",
           "value": 3.51
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.48
         }
       ],
       "chart": {
@@ -634,9 +634,9 @@
       "category": "market",
       "name": "CBOE Volatility Index",
       "name_zh": "VIX 波動率指數",
-      "value": 19.26,
+      "value": 18.38,
       "unit": "",
-      "data_date": "2026-12-01",
+      "data_date": "2026-12-02",
       "signal": "NEUTRAL",
       "signal_color": "positive",
       "interpretation": "CupSir 框架分類：NEUTRAL。",
@@ -652,10 +652,6 @@
         "target": "TVC:VIX"
       },
       "history": [
-        {
-          "date": "2026-10-21",
-          "value": 16.68
-        },
         {
           "date": "2026-10-22",
           "value": 19.03
@@ -771,6 +767,10 @@
         {
           "date": "2026-12-01",
           "value": 19.26
+        },
+        {
+          "date": "2026-12-02",
+          "value": 18.38
         }
       ],
       "chart": {
@@ -789,12 +789,12 @@
       "category": "market",
       "name": "US Dollar Index",
       "name_zh": "美元指數 DXY",
-      "value": 104.72,
+      "value": 104.84,
       "unit": "",
-      "data_date": "2026-12-01",
-      "signal": "USD STRENGTHENING",
-      "signal_color": "warning",
-      "interpretation": "CupSir 框架分類：USD STRENGTHENING。",
+      "data_date": "2026-12-02",
+      "signal": "STRONG USD",
+      "signal_color": "negative",
+      "interpretation": "CupSir 框架分類：STRONG USD。",
       "checklist": [
         "檢查一個月升跌幅",
         "美元急升是否壓制風險資產",
@@ -807,10 +807,6 @@
         "target": "TVC:DXY"
       },
       "history": [
-        {
-          "date": "2026-10-20",
-          "value": 101.73
-        },
         {
           "date": "2026-10-21",
           "value": 101.78
@@ -926,6 +922,10 @@
         {
           "date": "2026-12-01",
           "value": 104.72
+        },
+        {
+          "date": "2026-12-02",
+          "value": 104.84
         }
       ],
       "chart": {
@@ -939,9 +939,9 @@
       "category": "market",
       "name": "Copper Futures",
       "name_zh": "銅價",
-      "value": 5.504,
+      "value": 5.589,
       "unit": "USD",
-      "data_date": "2026-12-01",
+      "data_date": "2026-12-02",
       "signal": "NEUTRAL",
       "signal_color": "warning",
       "interpretation": "CupSir 框架分類：NEUTRAL。",
@@ -957,10 +957,6 @@
         "target": "COMEX:HG1!"
       },
       "history": [
-        {
-          "date": "2026-10-20",
-          "value": 6.567
-        },
         {
           "date": "2026-10-21",
           "value": 6.543
@@ -1076,6 +1072,10 @@
         {
           "date": "2026-12-01",
           "value": 5.504
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.589
         }
       ],
       "chart": {
@@ -1089,9 +1089,9 @@
       "category": "market",
       "name": "WTI Crude Oil",
       "name_zh": "WTI 原油",
-      "value": 86.41,
+      "value": 86.99,
       "unit": "USD",
-      "data_date": "2026-12-01",
+      "data_date": "2026-12-02",
       "signal": "DECLINING",
       "signal_color": "warning",
       "interpretation": "CupSir 框架分類：DECLINING。",
@@ -1107,10 +1107,6 @@
         "target": "NYMEX:CL1!"
       },
       "history": [
-        {
-          "date": "2026-10-20",
-          "value": 101.79
-        },
         {
           "date": "2026-10-21",
           "value": 97.15
@@ -1226,6 +1222,10 @@
         {
           "date": "2026-12-01",
           "value": 86.41
+        },
+        {
+          "date": "2026-12-02",
+          "value": 86.99
         }
       ],
       "chart": {
