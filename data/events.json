@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "time": "08:30 ET",
-    "title_zh": "貿易帳（Trade Balance）",
-    "notes": "進出口差額，公布數據為兩個月前的資料。",
-    "importance": 1,
-    "stars": "⭐"
-  },
-  {
     "date": "2026-12-09",
     "time": "14:00 ET",
     "title_zh": "聯儲局議息會議（FOMC）",
@@ -54,5 +46,29 @@
     "notes": "房地產週期指標，對利率敏感度高。",
     "importance": 2,
     "stars": "⭐⭐"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "08:30 ET",
+    "title_zh": "核心 PCE 物價指數（個人所得與支出）",
+    "notes": "Fed 最重視的通脹指標，直接影響利率預期。",
+    "importance": 3,
+    "stars": "⭐⭐⭐"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "08:30 ET",
+    "title_zh": "耐用品訂單（Durable Goods Orders）",
+    "notes": "企業資本開支意向的前瞻指標。",
+    "importance": 2,
+    "stars": "⭐⭐"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "10:00 ET",
+    "title_zh": "新屋銷售（New Home Sales）",
+    "notes": "房地產成交量指標。",
+    "importance": 1,
+    "stars": "⭐"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 06:36 UTC",
+  "updated_at": "2026-12-09 04:26 UTC",
   "overall_signal": "NEUTRAL",
   "total_score": 2,
   "category_labels": {
@@ -171,9 +171,9 @@
       "category": "macro",
       "name": "10Y-2Y Treasury Spread",
       "name_zh": "十年減兩年孳息差",
-      "value": 0.22,
+      "value": 0.18,
       "unit": "%",
-      "data_date": "2026-12-07",
+      "data_date": "2026-12-08",
       "signal": "RECOVERING",
       "signal_color": "warning",
       "interpretation": "CupSir 框架分類：RECOVERING。",
@@ -189,10 +189,6 @@
         "target": "T10Y2Y"
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "value": 0.31
-        },
         {
           "date": "2026-10-26",
           "value": 0.32
@@ -308,6 +304,10 @@
         {
           "date": "2026-12-07",
           "value": 0.22
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0.18
         }
       ],
       "chart": {
@@ -325,9 +325,9 @@
       "category": "macro",
       "name": "High Yield Credit Spread",
       "name_zh": "高收益信用差",
-      "value": 3.55,
+      "value": 3.63,
       "unit": "%",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "signal": "ELEVATED",
       "signal_color": "warning",
       "interpretation": "CupSir 框架分類：ELEVATED。",
@@ -343,10 +343,6 @@
         "target": "BAMLH0A0HYM2"
       },
       "history": [
-        {
-          "date": "2026-10-26",
-          "value": 3.3
-        },
         {
           "date": "2026-10-27",
           "value": 3.18
@@ -462,6 +458,10 @@
         {
           "date": "2026-12-04",
           "value": 3.55
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.63
         }
       ],
       "chart": {
@@ -479,12 +479,12 @@
       "category": "macro",
       "name": "Atlanta Fed GDPNow",
       "name_zh": "GDPNow 實時預估",
-      "value": 3.104,
+      "value": 1.608,
       "unit": "%",
       "data_date": "2026 年第四季",
-      "signal": "STRONG",
+      "signal": "MODERATE",
       "signal_color": "positive",
-      "interpretation": "CupSir 框架分類：STRONG。",
+      "interpretation": "CupSir 框架分類：MODERATE。",
       "checklist": [
         "是否連續兩季為負（技術性衰退）",
         "與官方 GDP 方向是否一致",
@@ -615,7 +615,7 @@
         },
         {
           "date": "2026-10-01",
-          "value": 3.1036
+          "value": 1.6079
         }
       ],
       "chart": {
@@ -634,9 +634,9 @@
       "category": "market",
       "name": "CBOE Volatility Index",
       "name_zh": "VIX 波動率指數",
-      "value": 23.26,
+      "value": 21.83,
       "unit": "",
-      "data_date": "2026-12-07",
+      "data_date": "2026-12-08",
       "signal": "DANGEROUS",
       "signal_color": "warning",
       "interpretation": "CupSir 框架分類：DANGEROUS。",
@@ -652,10 +652,6 @@
         "target": "TVC:VIX"
       },
       "history": [
-        {
-          "date": "2026-10-27",
-          "value": 17.52
-        },
         {
           "date": "2026-10-28",
           "value": 16.91
@@ -771,6 +767,10 @@
         {
           "date": "2026-12-07",
           "value": 23.26
+        },
+        {
+          "date": "2026-12-08",
+          "value": 21.83
         }
       ],
       "chart": {
