@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-15",
-    "time": "08:30 ET",
-    "title_zh": "生產者物價指數（PPI）",
-    "notes": "上游通脹壓力指標，通常在 CPI 之後一兩日發布。",
-    "importance": 2,
-    "stars": "⭐⭐"
-  },
-  {
     "date": "2026-12-16",
     "time": "08:30 ET",
     "title_zh": "零售銷售（Retail Sales）",
@@ -46,5 +38,13 @@
     "notes": "房地產成交量指標。",
     "importance": 1,
     "stars": "⭐"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "14:00 ET",
+    "title_zh": "FOMC 議息紀要（Minutes）",
+    "notes": "補充議息會議討論細節，關注委員分歧程度。",
+    "importance": 2,
+    "stars": "⭐⭐"
   }
 ]
