@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25 23:38 UTC",
-  "overall_signal": "NEUTRAL",
-  "total_score": 2,
+  "updated_at": "2026-12-29 02:42 UTC",
+  "overall_signal": "BULLISH",
+  "total_score": 3,
   "category_labels": {
     "macro": "一、宏觀環境",
     "market": "二、市場溫度",
@@ -173,7 +173,7 @@
       "name_zh": "十年減兩年孳息差",
       "value": 0.19,
       "unit": "%",
-      "data_date": "2026-12-24",
+      "data_date": "2026-12-28",
       "signal": "RECOVERING",
       "signal_color": "warning",
       "interpretation": "CupSir 框架分類：RECOVERING。",
@@ -189,10 +189,6 @@
         "target": "T10Y2Y"
       },
       "history": [
-        {
-          "date": "2026-11-12",
-          "value": 0.24
-        },
         {
           "date": "2026-11-13",
           "value": 0.27
@@ -308,6 +304,10 @@
         {
           "date": "2026-12-24",
           "value": 0.19
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0.19
         }
       ],
       "chart": {
@@ -325,9 +325,9 @@
       "category": "macro",
       "name": "High Yield Credit Spread",
       "name_zh": "高收益信用差",
-      "value": 3.55,
+      "value": 3.53,
       "unit": "%",
-      "data_date": "2026-12-23",
+      "data_date": "2026-12-24",
       "signal": "ELEVATED",
       "signal_color": "warning",
       "interpretation": "CupSir 框架分類：ELEVATED。",
@@ -343,10 +343,6 @@
         "target": "BAMLH0A0HYM2"
       },
       "history": [
-        {
-          "date": "2026-11-12",
-          "value": 3.2
-        },
         {
           "date": "2026-11-13",
           "value": 3.23
@@ -462,6 +458,10 @@
         {
           "date": "2026-12-23",
           "value": 3.55
+        },
+        {
+          "date": "2026-12-24",
+          "value": 3.53
         }
       ],
       "chart": {
@@ -634,12 +634,12 @@
       "category": "market",
       "name": "CBOE Volatility Index",
       "name_zh": "VIX 波動率指數",
-      "value": 14.82,
+      "value": 15.43,
       "unit": "",
-      "data_date": "2026-12-24",
-      "signal": "COMPLACENT",
-      "signal_color": "warning",
-      "interpretation": "CupSir 框架分類：COMPLACENT。",
+      "data_date": "2026-12-28",
+      "signal": "NEUTRAL",
+      "signal_color": "positive",
+      "interpretation": "CupSir 框架分類：NEUTRAL。",
       "checklist": [
         "是否在 20 至 30 的不明朗區間",
         "是否超過 30 或 45",
@@ -652,10 +652,6 @@
         "target": "TVC:VIX"
       },
       "history": [
-        {
-          "date": "2026-11-13",
-          "value": 19.3
-        },
         {
           "date": "2026-11-16",
           "value": 22.91
@@ -771,6 +767,10 @@
         {
           "date": "2026-12-24",
           "value": 14.82
+        },
+        {
+          "date": "2026-12-28",
+          "value": 15.43
         }
       ],
       "chart": {
