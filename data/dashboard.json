@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01 01:01 UTC",
+  "updated_at": "2027-01-02 00:59 UTC",
   "overall_signal": "BULLISH",
-  "total_score": 3,
+  "total_score": 4,
   "category_labels": {
     "macro": "一、宏觀環境",
     "market": "二、市場溫度",
@@ -789,9 +789,9 @@
       "category": "market",
       "name": "US Dollar Index",
       "name_zh": "美元指數 DXY",
-      "value": 107.0,
+      "value": 107.44,
       "unit": "",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "signal": "USD STRENGTHENING",
       "signal_color": "warning",
       "interpretation": "CupSir 框架分類：USD STRENGTHENING。",
@@ -807,10 +807,6 @@
         "target": "TVC:DXY"
       },
       "history": [
-        {
-          "date": "2026-11-17",
-          "value": 103.49
-        },
         {
           "date": "2026-11-18",
           "value": 103.86
@@ -926,6 +922,10 @@
         {
           "date": "2026-12-30",
           "value": 107.0
+        },
+        {
+          "date": "2026-12-31",
+          "value": 107.44
         }
       ],
       "chart": {
@@ -939,12 +939,12 @@
       "category": "market",
       "name": "Copper Futures",
       "name_zh": "銅價",
-      "value": 5.432,
+      "value": 5.982,
       "unit": "USD",
-      "data_date": "2026-12-30",
-      "signal": "NEUTRAL",
-      "signal_color": "warning",
-      "interpretation": "CupSir 框架分類：NEUTRAL。",
+      "data_date": "2026-12-31",
+      "signal": "BOTTOMING",
+      "signal_color": "positive",
+      "interpretation": "CupSir 框架分類：BOTTOMING。",
       "checklist": [
         "距三個月低位的反彈幅度",
         "是否形成底部",
@@ -957,10 +957,6 @@
         "target": "COMEX:HG1!"
       },
       "history": [
-        {
-          "date": "2026-11-17",
-          "value": 5.976
-        },
         {
           "date": "2026-11-18",
           "value": 5.66
@@ -1076,6 +1072,10 @@
         {
           "date": "2026-12-30",
           "value": 5.432
+        },
+        {
+          "date": "2026-12-31",
+          "value": 5.982
         }
       ],
       "chart": {
@@ -1089,9 +1089,9 @@
       "category": "market",
       "name": "WTI Crude Oil",
       "name_zh": "WTI 原油",
-      "value": 76.36,
+      "value": 80.87,
       "unit": "USD",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "signal": "CYCLE COMPLETION",
       "signal_color": "positive",
       "interpretation": "CupSir 框架分類：CYCLE COMPLETION。",
@@ -1107,10 +1107,6 @@
         "target": "NYMEX:CL1!"
       },
       "history": [
-        {
-          "date": "2026-11-17",
-          "value": 86.01
-        },
         {
           "date": "2026-11-18",
           "value": 83.26
@@ -1226,6 +1222,10 @@
         {
           "date": "2026-12-30",
           "value": 76.36
+        },
+        {
+          "date": "2026-12-31",
+          "value": 80.87
         }
       ],
       "chart": {
